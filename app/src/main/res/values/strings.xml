@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">VrVillage</string>
+    <string name="menu_home">Dashboard</string>
+    <string name="menu_logout">Log Out</string>
+</resources>

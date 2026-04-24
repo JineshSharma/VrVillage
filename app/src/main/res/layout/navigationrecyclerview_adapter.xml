@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+
+    <com.google.android.material.card.MaterialCardView
+        style="@style/Widget.MaterialComponents.CardView"
+        android:id="@+id/cardd"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:rippleColor="@color/purple_500"
+        android:layout_margin="@dimen/_2sdp"
+        app:strokeWidth="@dimen/_1sdp"
+        app:cardCornerRadius="@dimen/_5sdp">
+
+        <!-- Card contents. -->
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+            <!--<com.google.android.material.card.MaterialCardView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="@dimen/_5sdp"
+                android:id="@+id/card_btn"
+                app:cardCornerRadius="@dimen/_25sdp"
+                app:cardElevation="@dimen/_1sdp"
+                app:rippleColor="@color/purple_500">
+                <ImageView
+                    android:layout_width="@dimen/_21sdp"
+                    android:layout_height="@dimen/_21sdp"
+                    android:id="@+id/img_icon">
+                </ImageView>
+            </com.google.android.material.card.MaterialCardView>
+-->
+            <ImageView
+                android:layout_width="@dimen/_21sdp"
+                android:layout_height="@dimen/_21sdp"
+                android:layout_marginLeft="@dimen/_10sdp"
+                android:id="@+id/img_icon">
+            </ImageView>
+
+
+            <TextView
+        android:id="@+id/nav"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentLeft="true"
+        android:layout_marginTop="@dimen/_10sdp"
+        android:lineSpacingMultiplier="0.6"
+        android:layout_margin="@dimen/_10sdp"
+        android:text="Item"
+        android:textColor="#000000"
+        android:textSize="@dimen/_15sdp"
+
+        />
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+</RelativeLayout>
